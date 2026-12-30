@@ -1,0 +1,6 @@
+.env
+.venv/
+__pycache__/
+sent_quotes.csv
+.langgraph_api/
+error.txt

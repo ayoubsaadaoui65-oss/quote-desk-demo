@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "quote_desk": "./graph.py:studio_graph"
+  },
+  "env": ".env"
+}
